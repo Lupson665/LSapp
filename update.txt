@@ -11,8 +11,8 @@
 # sha256  = SHA-256 checksum of the installer
 # notes   = what is new, items separated with |
 
-version=0.000.8
-module=6
-url=https://github.com/Lupson665/LSapp/releases/download/v0.000.8/LSapp_Setup_0.000.8.exe
-sha256=b07747c7e9d38a79ab517cc568fd2acf8139e1e6e94e190e9147013d01a76eff
-notes=New boards: WeAct RA4M1 (all pins, named like on the board) and Arduino UNO R4 Minima|Install bootloader: a new WeAct RA4M1 board gets the Arduino bootloader from LSapp, no other program needed|Board configurator: drawing of the board, click a pin to choose it|Pictures and wiring diagrams in Read more|Getting started guide, Help menu and tips|LSapp now installs into C:\Program Files\LSapp; your data is kept in %LOCALAPPDATA%\Lupson Simulation\LSapp (copied there on the first start)
+version=0.000.9
+module=7
+url=https://github.com/Lupson665/LSapp/releases/download/v0.000.9/LSapp_Setup_0.000.9.exe
+sha256=ec22b20aa012c92ab5088050f797cf29f082f5ec3e8c2cc774ad625e66a2bb0b
+notes=Mega, WeAct RA4M1, UNO R4 Minima and Pico: up to 256 buttons and 256 lamps per board (74HC165/74HC595 chains up to 32 chips)|New element: 74HC4067 mixed – buttons and potentiometers on one multiplexer|Encoders on board pins are read in the background – no lost steps when turning fast|New LSapp WASM module v7: uses far less MSFS memory, no OUT_OF_BOUNDS error with many boards – close MSFS before updating|New element: DM13A / MBI5026 chain – 16 lamps per board, boards chained|LSboard firmware v10 – flash your boards again to use the new features|Board drawings shown from the front with USB at the bottom; WeAct RA4M1 drawing fixed (pin pairs were swapped) – check WeAct wiring|Assignments follow their channels after a board change|New Backlight STOP button: backlight of all boards off, whatever MSFS sends|Fix: lamps and backlights stayed on after closing MSFS|Fix: SimConnect exception 25 when a flight was loaded
